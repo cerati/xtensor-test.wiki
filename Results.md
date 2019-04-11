@@ -10,5 +10,5 @@ Intel(R) Xeon(R) Gold 6130 CPU @ 2.10GHz
 
 # Results
 
-Results can be found at [this spreadsheet] (https://docs.google.com/spreadsheets/d/1AqApo9y2J0s7kemO8M8Yd4JMuHl1_q32hrLFY576n-w/edit?usp=sharing),
+Results can be found at [this spreadsheet](https://docs.google.com/spreadsheets/d/1AqApo9y2J0s7kemO8M8Yd4JMuHl1_q32hrLFY576n-w/edit?usp=sharing),
 where the list of tests performed comes from [these lines in xtensor-test.cc](https://github.com/cerati/xtensor-test/blob/master/xtensor-test.cc#L422-L447).
