@@ -12,7 +12,7 @@ icc -O3 -march=skylake-avx512 -DXTENSOR_USE_XSIMD -I /home/users/cerati/minicond
 ## GCC8.2
 c++ (GCC) 8.2.1 20180919
 
-c++ -O3 -march=skylake-avx512 -DXTENSOR_USE_XSIMD -I /home/users/cerati/miniconda2/include/ xtensor-test.cc -o xtensor-test.exe
+c++ -O3 -march=skylake-avx512 -DXTENSOR_USE_XSIMD -I /home/users/cerati/miniconda2/include/ xtensor-test.cc -o xtensor-test.exe -mprefer-vector-width=512
 
 # Results 
 
