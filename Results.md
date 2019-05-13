@@ -34,5 +34,5 @@ Results can be found at [this spreadsheet](https://docs.google.com/spreadsheets/
 
 ## GCC9.0
 
-Results can be found at [this spreadsheet](https://docs.google.com/spreadsheets/d/16Msx-a8tZCUbnOkc40Znu3UmArdcgCDGM3YtTZ4n_tU/edit?usp=sharing)
+Results can be found at [this spreadsheet](https://docs.google.com/spreadsheets/d/16Msx-a8tZCUbnOkc40Znu3UmArdcgCDGM3YtTZ4n_tU/edit?usp=sharing).
 Note that these are from a slightly different machine (Intel(R) Xeon(R) Gold 6148 CPU @ 2.40GHz).
